@@ -1,5 +1,4 @@
-﻿# affiliate_marketing_agency
-# India Affiliate Marketing Agencies Scraper 🚀
+﻿# India Affiliate Marketing Agencies Scraper 🚀
 
 A powerful data extraction project that captured comprehensive contact information for affiliate marketing agencies and companies operating across India. 
 
